@@ -25,4 +25,8 @@ In terms of options for our analysis of November rainfall, the observational rec
 
 ### historical (CMIP6)
 
-- Larger CMIP6 historical ensembles: 4,840 (40 members, 121 years spanning 1900-2021)
+https://pcmdi.llnl.gov/CMIP6/ArchiveStatistics/esgf_data_holdings/CMIP/index.html
+
+- EC-Earth3: 12,045 (73 members, 165 years spanning 1850-2014)
+- CanESM5: 10,725 (65 members, 165 years spanning 1850-2014)
+- 
