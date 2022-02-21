@@ -12,13 +12,16 @@ In terms of options for our analysis of November rainfall, the observational rec
 - NorCPM1: 8,260 or 4,130 samples (10 or 20 (`i1` and `i2`) members, 59 initial dates spanning 1960-2018, 10-7=3 independent lead times)
 - EC-Earth-Consortium: 6,195 or 4,130 samples (10 or 15 (`r[6-10]i2`) members, 59 initial dates spanning 1960-2018, 10-3=7 independent lead times)
 - MIROC6: 4,130 samples (10 members, 59 initial dates spanning 1960-2018, 10-3=7 independent lead times)
+  - ESGF: 4,340 samples (10 members, 62 initial dates spanning 1960-2021, 10-3=7 independent lead times)
 - HadGEM3-GC31-MM: 4,130 samples (10 members, 59 initial dates spanning 1960-2018, 10-3=7 independent lead times)
 - IPSL-CM6A-LR: 3,990 samples (10 members, 57 initial dates spanning 1960-2016, 10-3=7 independent lead times)
 - BCC-CSM2-MR: 3,024 (8 members, 54 initial dates spanning 1961-2014, 10-3=7 independent lead times)
 - MPI-ESM1-2-HR: 2,065 samples (5 members, 59 initial dates spanning 1960-2018, 10-3=7 independent lead times)
+  - ESGF: 4,130 samples (10 members, 59 initial dates spanning 1960-2018, 10-3=7 independent lead times)
 - CMCC-CM2-SR5: 2,065 (5 members, 59 initial dates spanning 1960-2018, 10-3=7 independent lead times)
   - ESGF: 4,200 (10 members, 60 initial dates spanning 1960-2019, 10-3=7 independent lead times)
 - MRI-ESM2-0: 1,800 samples (10 members, 60 initial dates spanning 1960-2019, 6-3=3 independent lead times)
+- FGOALS-f3-L [on ESGF]: (3 members, 57 initial dates spanning 1960-2016)
 
 ### CESM2 Large Ensemble
 
