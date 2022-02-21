@@ -17,6 +17,7 @@ In terms of options for our analysis of November rainfall, the observational rec
 - BCC-CSM2-MR: 3,024 (8 members, 54 initial dates spanning 1961-2014, 10-3=7 independent lead times)
 - MPI-ESM1-2-HR: 2,065 samples (5 members, 59 initial dates spanning 1960-2018, 10-3=7 independent lead times)
 - CMCC-CM2-SR5: 2,065 (5 members, 59 initial dates spanning 1960-2018, 10-3=7 independent lead times)
+  - ESGF: 4,200 (10 members, 60 initial dates spanning 1960-2019, 10-3=7 independent lead times)
 - MRI-ESM2-0: 1,800 samples (10 members, 60 initial dates spanning 1960-2019, 6-3=3 independent lead times)
 
 ### CESM2 Large Ensemble
