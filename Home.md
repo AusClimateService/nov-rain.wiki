@@ -16,7 +16,7 @@ In terms of options for our analysis of November rainfall, the observational rec
 - MIROC6: 4,130 samples (10 members, 59 initial dates spanning 1960-2018, 10-3=7 independent lead times)
   - ESGF: 4,340 samples (10 members, 62 initial dates spanning 1960-2021, 10-3=7 independent lead times)
 - IPSL-CM6A-LR: 5,130 samples (10 members, 57 initial dates spanning 1960-2016, 10-1=9 independent lead times)
-- BCC-CSM2-MR: 3,024 (8 members, 54 initial dates spanning 1961-2014, 10-3=7 independent lead times)
+- BCC-CSM2-MR: 3,888 (8 members, 54 initial dates spanning 1961-2014, 10-1=9 independent lead times)
 - MPI-ESM1-2-HR: 2,065 samples (5 members, 59 initial dates spanning 1960-2018, 10-3=7 independent lead times)
   - ESGF: 4,130 samples (10 members, 59 initial dates spanning 1960-2018, 10-3=7 independent lead times)
 - CMCC-CM2-SR5: 2,065 (5 members, 59 initial dates spanning 1960-2018, 10-3=7 independent lead times)
